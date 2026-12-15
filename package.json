@@ -1,0 +1,23 @@
+{
+  "name": "project_with_db",
+  "version": "1.0.0",
+  "description": "Практическая работа №3 - Тестирование интеграции с БД",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 30000,
+    "verbose": true
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sequelize": "^6.37.0",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
